@@ -1,6 +1,36 @@
 {
     "files": [
         {
+            "path": "mods/architectury-13.0.11-fabric.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/architectury-13.0.11-fabric.jar",
+            "hash": "5d7a93f9b84d8facf6a7d7a51d71158b",
+            "size": 600921
+        },
+        {
+            "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/chat_heads-0.15.7-fabric-1.21.jar",
+            "hash": "94422ae39ff5ad7c6da661fffa61cb50",
+            "size": 86944
+        },
+        {
+            "path": "mods/chatanimation-fabric-1.3.3+mc1.21.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/chatanimation-fabric-1.3.3+mc1.21.jar",
+            "hash": "ec16581e142ce7e048f245070ee848c8",
+            "size": 431015
+        },
+        {
+            "path": "mods/cloth-config-15.0.140-fabric.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/cloth-config-15.0.140-fabric.jar",
+            "hash": "a2c091b027ad6ba8e54b07020fd45884",
+            "size": 1157166
+        },
+        {
+            "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+            "hash": "8715713c6b63565a5eafb4c925275035",
+            "size": 20723
+        },
+        {
             "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
             "hash": "4e3c20995231312071624a569630ecbc",
@@ -13,10 +43,22 @@
             "size": 2452735
         },
         {
+            "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
+            "hash": "dd78dcb947b56090b41f943a7cc45da8",
+            "size": 8142858
+        },
+        {
             "path": "mods/ferritecore-7.0.3-fabric.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ferritecore-7.0.3-fabric.jar",
             "hash": "b8513c8c3eef01ea1117ed8d8cba060d",
             "size": 123450
+        },
+        {
+            "path": "mods/graves-3.4.4+1.21.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/graves-3.4.4+1.21.jar",
+            "hash": "d4108eec58cc5090fe7905170ce8f46d",
+            "size": 1709158
         },
         {
             "path": "mods/ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
@@ -26,22 +68,130 @@
             "lite_skip": true
         },
         {
+            "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/Jade-1.21.1-Fabric-15.10.6.jar",
+            "hash": "be81fdbb2c03889c463260b52739621c",
+            "size": 740746
+        },
+        {
+            "path": "mods/jamlib-fabric-1.3.6+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/jamlib-fabric-1.3.6+1.21.1.jar",
+            "hash": "20d5808455cabb6100cdb795a9a9fde1",
+            "size": 187766
+        },
+        {
+            "path": "mods/jei-1.21.1-fabric-19.51.0.418.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/jei-1.21.1-fabric-19.51.0.418.jar",
+            "hash": "e1f77cb31adcd3061008f96c19f1ec51",
+            "size": 1836225
+        },
+        {
+            "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/lambdynamiclights-4.8.11+1.21.1.jar",
+            "hash": "fc7e8b48d98bc94025ea70c1ed441b2f",
+            "size": 2023375
+        },
+        {
             "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/lithium-fabric-0.15.4+mc1.21.1.jar",
             "hash": "6fd6783640f42130f041b50cca2d3be6",
             "size": 797454
         },
         {
-            "path": "mods/realmwars-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-1.0.0.jar",
-            "hash": "ab2d638c92261125e8e9e5d82953df71",
-            "size": 117186
+            "path": "mods/modmenu-11.0.5.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/modmenu-11.0.5.jar",
+            "hash": "52ed39a3015ef3e6b02915d87a8aabae",
+            "size": 975846
+        },
+        {
+            "path": "mods/notenoughanimations-fabric-1.12.4-mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/notenoughanimations-fabric-1.12.4-mc1.21.1.jar",
+            "hash": "6afb17a78bec2140a3904dcd6d1a3d92",
+            "size": 1948132
+        },
+        {
+            "path": "mods/placeholder-api-2.4.2+1.21.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/placeholder-api-2.4.2+1.21.jar",
+            "hash": "4de8568a088a276c94168514d625413d",
+            "size": 232325
+        },
+        {
+            "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/PresenceFootsteps-1.11.2+1.21.jar",
+            "hash": "cf94f9107e5717c9af4fe21b28254df0",
+            "size": 5694024
+        },
+        {
+            "path": "mods/realmwars-2.0.0.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-2.0.0.jar",
+            "hash": "0d5cd9567dd2efb432c9d82f3453ee49",
+            "size": 184817
+        },
+        {
+            "path": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+            "hash": "79d01b3131d41091b3427367564a26e9",
+            "size": 379091
+        },
+        {
+            "path": "mods/skinlayers3d-fabric-1.11.2-mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/skinlayers3d-fabric-1.11.2-mc1.21.1.jar",
+            "hash": "b5bcc7224d00acd14741d4c3a726b5a4",
+            "size": 1988649
+        },
+        {
+            "path": "mods/skinrestorer-2.11.0+1.21-fabric.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/skinrestorer-2.11.0+1.21-fabric.jar",
+            "hash": "174f49b8063c5c699dd08c0e84a2b64a",
+            "size": 290724
+        },
+        {
+            "path": "mods/sleep-v3.3.2.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/sleep-v3.3.2.jar",
+            "hash": "372a7d1177941ba2cbf67cd0f991506e",
+            "size": 191821
         },
         {
             "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/sodium-fabric-0.8.15+mc1.21.1.jar",
             "hash": "943a1f90525ebc71feafb34a2634c735",
             "size": 1578370
+        },
+        {
+            "path": "mods/sort_it_out-fabric-1.5.0+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/sort_it_out-fabric-1.5.0+1.21.1.jar",
+            "hash": "aa8dd56d6c29489f18c232e58e384aea",
+            "size": 107908
+        },
+        {
+            "path": "mods/sound-physics-remastered-fabric-1.21.1-1.4.10.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/sound-physics-remastered-fabric-1.21.1-1.4.10.jar",
+            "hash": "9920768591c7dfb41bc3cd3fd2393828",
+            "size": 202561
+        },
+        {
+            "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/voicechat-fabric-1.21.1-2.6.22.jar",
+            "hash": "dccfc2a487792d2d52ca91d19b9d7f6d",
+            "size": 5369475
+        },
+        {
+            "path": "mods/voicemessages-fabric-1.0.13-1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/voicemessages-fabric-1.0.13-1.21.1.jar",
+            "hash": "12fe3941011888f34b8cb378244b8f83",
+            "size": 121214
+        },
+        {
+            "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+            "hash": "aadf11f5a793296be7c195e1ca388492",
+            "size": 1131265
+        },
+        {
+            "path": "mods/zoomify-2.15.2+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/zoomify-2.15.2+1.21.1.jar",
+            "hash": "e3beea86fba08bffe61ccad28df6c676",
+            "size": 872937
         }
     ]
 }
