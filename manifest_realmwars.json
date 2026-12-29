@@ -1,0 +1,47 @@
+{
+    "files": [
+        {
+            "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+            "hash": "4e3c20995231312071624a569630ecbc",
+            "size": 1536680
+        },
+        {
+            "path": "mods/fabric-api-0.116.17+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/fabric-api-0.116.17+1.21.1.jar",
+            "hash": "e027a4f5fcf21ee26fa48de7e7033c2b",
+            "size": 2452735
+        },
+        {
+            "path": "mods/ferritecore-7.0.3-fabric.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ferritecore-7.0.3-fabric.jar",
+            "hash": "b8513c8c3eef01ea1117ed8d8cba060d",
+            "size": 123450
+        },
+        {
+            "path": "mods/ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
+            "hash": "3d76d97029223a57e291f676c8eb6d5d",
+            "size": 341187,
+            "lite_skip": true
+        },
+        {
+            "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+            "hash": "6fd6783640f42130f041b50cca2d3be6",
+            "size": 797454
+        },
+        {
+            "path": "mods/realmwars-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-1.0.0.jar",
+            "hash": "ab2d638c92261125e8e9e5d82953df71",
+            "size": 117186
+        },
+        {
+            "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+            "hash": "943a1f90525ebc71feafb34a2634c735",
+            "size": 1578370
+        }
+    ]
+}
