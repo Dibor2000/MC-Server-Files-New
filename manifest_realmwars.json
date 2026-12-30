@@ -122,10 +122,10 @@
             "size": 5694024
         },
         {
-            "path": "mods/realmwars-2.3.0.jar",
-            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-2.3.0.jar",
-            "hash": "45a9cf6b94fcfaab6b128ca345bbe44a",
-            "size": 244767
+            "path": "mods/realmwars-3.0.0.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-3.0.0.jar",
+            "hash": "3d93a6df69b7bf8a19e7c59a7876ea63",
+            "size": 294439
         },
         {
             "path": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
