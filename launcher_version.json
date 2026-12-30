@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/Dibor2000/MC-Server-Files-New/releases/download/2.3/launcher.exe",
-    "sha256":  "7d220225894d276f68baa80ba9cda41cbff9ee3a5f9b2d788d3cf962c4a11aa6",
-    "version":  "2.3",
-    "notes":  "Переход на ClanRealms v2.0.0: кланы игроков вместо NPC-фракций, приват чанков 9×9, защита территорий и от взрывов, 16 технологий (4 тира), дипломатия, обновлённый интерфейс лаунчера, улучшенные естественные цвета и контраст 2D/3D карты ServerPulse."
+  "version": "2.4",
+  "download_url": "https://github.com/Dibor2000/MC-Server-Files-New/releases/download/2.4/launcher.exe",
+  "sha256": "14201a2c0f570a44b95e6713f2cdf27095fb9e071b07430d7a5b7989aa00683e",
+  "notes": "EcoRealms 2.2: единый вход (лаунчер + сервер + карта), древо технологий, личные усадьбы и города (частные/общие чанки, районы, законы, выборы), видимое загрязнение/кислотный дождь/уровень моря, Небесное тело и заражение, исправлены 3D-приваты на карте."
 }
