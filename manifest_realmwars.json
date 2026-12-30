@@ -124,8 +124,8 @@
         {
             "path": "mods/realmwars-2.4.0.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/realmwars-2.4.0.jar",
-            "hash": "976cc01d99f6d90cf8c4d09f927a3275",
-            "size": 331819
+            "hash": "5ec82aba2a25071a2092ddb46e00de01",
+            "size": 331910
         },
         {
             "path": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
