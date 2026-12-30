@@ -19,12 +19,6 @@
             "size": 431015
         },
         {
-            "path": "mods/clanrealms-2.0.0.jar",
-            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/clanrealms-2.0.0.jar",
-            "hash": "a01b3b9aace34cba9d63a10812c74bb0",
-            "size": 101987
-        },
-        {
             "path": "mods/cloth-config-15.0.140-fabric.jar",
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/cloth-config-15.0.140-fabric.jar",
             "hash": "a2c091b027ad6ba8e54b07020fd45884",
@@ -35,6 +29,12 @@
             "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
             "hash": "8715713c6b63565a5eafb4c925275035",
             "size": 20723
+        },
+        {
+            "path": "mods/ecorealms-2.0.0.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ecorealms-2.0.0.jar",
+            "hash": "2c6db92d311108c3ff09ceedfac4693f",
+            "size": 177333
         },
         {
             "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
