@@ -31,10 +31,10 @@
             "size": 20723
         },
         {
-            "path": "mods/ecorealms-2.0.0.jar",
-            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ecorealms-2.0.0.jar",
-            "hash": "2c6db92d311108c3ff09ceedfac4693f",
-            "size": 177333
+            "path": "mods/ecorealms-2.1.0.jar",
+            "url": "https://raw.githubusercontent.com/Dibor2000/MC-Server-Files-New/main/realmwars_mods/ecorealms-2.1.0.jar",
+            "hash": "7f7c783b620ae6beba8f8bb2fac8cfa7",
+            "size": 224832
         },
         {
             "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
